@@ -1,0 +1,236 @@
+
+/* Basic Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+
+/* Header */
+
+header {
+    background-color: #222;
+    color: white;
+    padding: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: orange;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+
+/* Home Section */
+
+.home {
+    background-color: #292929;
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.home h2 {
+    color: orange;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.home p {
+    font-size: 17px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.btn {
+    background-color: orange;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: darkorange;
+}
+
+
+/* Restaurant Section */
+
+.restaurants {
+    padding: 50px 7%;
+}
+
+.restaurants h2 {
+    text-align: center;
+    font-size: 30px;
+    color: #222;
+    margin-bottom: 12px;
+}
+
+.description {
+    text-align: center;
+    color: #777;
+    margin-bottom: 35px;
+}
+
+
+/* Restaurant Grid */
+
+.restaurant-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+}
+
+
+/* Restaurant Cards */
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    border-left: 5px solid orange;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+.card:hover {
+    background-color: #fff5e8;
+}
+
+.number {
+    color: orange;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: #222;
+}
+
+.card p {
+    color: #666;
+    margin-bottom: 18px;
+    line-height: 1.5;
+}
+
+.card span {
+    color: #d66b00;
+    font-weight: bold;
+}
+
+
+/* About Section */
+
+.about {
+    background-color: #292929;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.about h2 {
+    color: orange;
+    margin-bottom: 20px;
+}
+
+.about p {
+    line-height: 1.8;
+    max-width: 700px;
+    margin: auto;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #171717;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 2;
+}
+
+footer h2 {
+    color: orange;
+}
+
+
+/* Tablet */
+
+@media (min-width: 600px) {
+
+    .restaurant-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* Desktop */
+
+@media (min-width: 900px) {
+
+    .restaurant-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+
+/* Container Query */
+
+.restaurants {
+    container-type: inline-size;
+}
+
+@container (min-width: 700px) {
+
+    .card h3 {
+        font-size: 24px;
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 500px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    .home h2 {
+        font-size: 28px;
+    }
+
+}
